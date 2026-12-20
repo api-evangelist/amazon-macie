@@ -1701,11 +1701,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-macie-batch-update-automated-discovery-accounts-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-macie-batch-update-automated-discovery-accounts-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-macie-block-public-access-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -2232,11 +2232,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-macie-list-automated-discovery-accounts-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-macie-list-automated-discovery-accounts-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-macie-list-classification-jobs-request-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -4037,6 +4037,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -4101,6 +4104,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   llms/amazon-macie-llms-provenance.yml:
